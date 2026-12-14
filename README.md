@@ -1,9 +1,9 @@
-# ☕ Dashboard Visualisasi Data – Penjualan Kedai Kopi 2025
+# Dashboard Visualisasi Data – Penjualan Kedai Kopi 2025
 
 Dashboard Tugas Visualisasi Data Pertemuan 14. Dashboard ini menampilkan data penjualan sebuah kedai kopi selama Januari–Desember 2025 dalam bentuk kartu ringkasan, grafik interaktif, dan tabel.
 
-**🔗 Demo online:** https://dashboard-visualisasi-data-zeta.vercel.app/  
-**📁 Repository:** https://github.com/icebwast/dashboard-visualisasi-data
+** Demo online:** https://dashboard-visualisasi-data-zeta.vercel.app/  
+** Repository:** https://github.com/icebwast/dashboard-visualisasi-data
 
 ## Identitas
 
@@ -62,12 +62,13 @@ Proyek di-deploy ke **Vercel** dengan cara meng-import repository GitHub ini ke 
 ## Screenshot
 
 ### Tampilan Desktop
-![Desktop 1](screenshot/desktop-1.jpg)
-![Desktop 2](screenshot/desktop-2.jpg)
+![Desktop 1](screenshot/desktop-1.jpeg)
+
+![Desktop 2](screenshot/desktop-2.jpeg)
 
 ### Tampilan Mobile
 <p>
-  <img src="screenshot/mobile-1.jpg" width="250">
-  <img src="screenshot/mobile-2.jpg" width="250">
-  <img src="screenshot/mobile-3.jpg" width="250">
+  <img src="screenshot/mobile-1.jpeg" width="250">
+  <img src="screenshot/mobile-2.jpeg" width="250">
+  <img src="screenshot/mobile-3.jpeg" width="250">
 </p>
