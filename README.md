@@ -1,17 +1,17 @@
 # ☕ Dashboard Visualisasi Data – Penjualan Kedai Kopi 2025
 
-Dashboard visualisasi data berbasis web untuk Tugas Visualisasi Data Pertemuan 14. Dashboard ini menampilkan data penjualan sebuah kedai kopi selama Januari–Desember 2025 dalam bentuk kartu ringkasan, grafik interaktif, dan tabel.
+Dashboard Tugas Visualisasi Data Pertemuan 14. Dashboard ini menampilkan data penjualan sebuah kedai kopi selama Januari–Desember 2025 dalam bentuk kartu ringkasan, grafik interaktif, dan tabel.
 
-**🔗 Demo online:** https://NAMA-PROYEK.vercel.app  
-**📁 Repository:** https://github.com/USERNAME/dashboard-visualisasi-data
+**🔗 Demo online:** https://dashboard-visualisasi-data-zeta.vercel.app/  
+**📁 Repository:** https://github.com/icebwast/dashboard-visualisasi-data
 
 ## Identitas
 
 | | |
 |---|---|
-| Nama | _isi nama_ |
-| NIM | _isi NIM_ |
-| Kelas | _isi kelas_ |
+| Nama | Willyan Hyuga Pratama |
+| NIM | 2211102129 |
+| Kelas | S1IF-11-GAB-02 [AFF] |
 | Mata Kuliah | Visualisasi Data |
 
 ## Teknologi
@@ -55,19 +55,19 @@ dashboard-visualisasi-data/
 └── README.md
 ```
 
-## Cara Menjalankan Secara Lokal
-
-1. Clone repository:
-   ```bash
-   git clone https://github.com/USERNAME/dashboard-visualisasi-data.git
-   ```
-2. Buka file `index.html` di browser (atau gunakan ekstensi Live Server di VS Code).
-
 ## Deployment
 
-Proyek di-deploy ke **Vercel** dengan cara meng-import repository GitHub ini ke Vercel (Framework Preset: *Other*, tanpa build command). Setiap push ke branch `main` akan otomatis memperbarui situs.
+Proyek di-deploy ke **Vercel** dengan cara meng-import repository GitHub ini ke Vercel (Framework Preset: *Other*, tanpa build command).
 
 ## Screenshot
 
-![Tampilan Desktop](screenshot/desktop.png)
-![Tampilan Mobile](screenshot/mobile.png)
+### Tampilan Desktop
+![Desktop 1](screenshot/desktop-1.jpg)
+![Desktop 2](screenshot/desktop-2.jpg)
+
+### Tampilan Mobile
+<p>
+  <img src="screenshot/mobile-1.jpg" width="250">
+  <img src="screenshot/mobile-2.jpg" width="250">
+  <img src="screenshot/mobile-3.jpg" width="250">
+</p>
