@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard Visualisasi Data Penjualan Kedai Kopi berbasis Web menggunakan HTML, CSS, JavaScript, dan Chart.js" />
+  <title>Dashboard Penjualan Kedai Kopi 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div>
+        <h1>☕ Dashboard Penjualan Kedai Kopi</h1>
+        <p class="subtitle">Visualisasi data penjualan Januari – Desember 2025</p>
+      </div>
+      <div class="filter">
+        <label for="periode">Periode</label>
+        <select id="periode">
+          <option value="all">Setahun Penuh</option>
+          <option value="Q1">Kuartal 1 (Jan–Mar)</option>
+          <option value="Q2">Kuartal 2 (Apr–Jun)</option>
+          <option value="Q3">Kuartal 3 (Jul–Sep)</option>
+          <option value="Q4">Kuartal 4 (Okt–Des)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Kartu ringkasan (KPI) -->
+    <section class="kpi-grid" aria-label="Ringkasan">
+      <article class="kpi">
+        <span class="kpi-label">Total Pendapatan</span>
+        <strong class="kpi-value" id="kpi-pendapatan">-</strong>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Total Transaksi</span>
+        <strong class="kpi-value" id="kpi-transaksi">-</strong>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Rata-rata per Transaksi</span>
+        <strong class="kpi-value" id="kpi-rata">-</strong>
+      </article>
+      <article class="kpi">
+        <span class="kpi-label">Kategori Terlaris</span>
+        <strong class="kpi-value" id="kpi-terlaris">-</strong>
+      </article>
+    </section>
+
+    <!-- Grafik -->
+    <section class="chart-grid">
+      <article class="card card-wide">
+        <h2>Tren Pendapatan Bulanan</h2>
+        <p class="card-desc">Line chart pendapatan total per bulan (dalam juta rupiah)</p>
+        <div class="chart-box"><canvas id="lineChart"></canvas></div>
+      </article>
+
+      <article class="card">
+        <h2>Pendapatan per Kategori</h2>
+        <p class="card-desc">Bar chart perbandingan pendapatan antar kategori produk</p>
+        <div class="chart-box"><canvas id="barChart"></canvas></div>
+      </article>
+
+      <article class="card">
+        <h2>Metode Pembayaran</h2>
+        <p class="card-desc">Pie chart proporsi jumlah transaksi per metode pembayaran</p>
+        <div class="chart-box"><canvas id="pieChart"></canvas></div>
+      </article>
+    </section>
+
+    <!-- Tabel data -->
+    <section class="card table-card">
+      <h2>Tabel Data</h2>
+      <p class="card-desc">Rincian pendapatan per bulan dan kategori (juta rupiah)</p>
+      <div class="table-wrap">
+        <table id="dataTable">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Tugas Visualisasi Data – Pertemuan 14 · Dibuat dengan HTML, CSS, JavaScript &amp; Chart.js</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
